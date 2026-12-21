@@ -1,0 +1,14 @@
+{
+  "name": "shipnow-api",
+  "version": "1.2.0",
+  "description": "ShipNow API - Pre-entrega Modulo 2: mocking y seed",
+  "type": "module",
+  "scripts": { "dev": "nodemon server.js", "start": "node server.js" },
+  "dependencies": {
+    "@faker-js/faker": "^9.9.0",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "mongoose": "^8.9.5"
+  },
+  "devDependencies": { "nodemon": "^3.1.9" }
+}
